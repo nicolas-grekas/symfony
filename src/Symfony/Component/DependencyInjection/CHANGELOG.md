@@ -1,6 +1,11 @@
 CHANGELOG
 =========
 
+8.3
+---
+
+ * Add `#[AutowireStack]` to inject a stack of decorators into an argument
+
 8.2
 ---
 
