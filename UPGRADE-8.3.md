@@ -29,6 +29,11 @@ Cache
    Since the table only contains cached data, you can also drop it: the adapter creates it again on the next save.
    Tables on MySQL, Oracle and SQLite can be kept as they are, since their columns can store timestamps until 2106 at least.
 
+DependencyInjection
+-------------------
+
+ * [BC BREAK] Callable adapters now report incompatible argument counts and disjoint parameter or return types during container compilation. Check that the target method accepts the arguments declared by the interface and returns a compatible value
+
 DoctrineBridge
 --------------
 

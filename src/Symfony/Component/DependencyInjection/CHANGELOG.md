@@ -1,6 +1,11 @@
 CHANGELOG
 =========
 
+8.3
+---
+
+ * Check callable adapter signatures during container compilation
+
 8.2
 ---
 
