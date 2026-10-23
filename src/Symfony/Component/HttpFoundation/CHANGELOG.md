@@ -5,6 +5,7 @@ CHANGELOG
 ---
 
  * Make `PdoSessionHandler` create the lifetime and time columns as 64-bit integers on MySQL, PostgreSQL and SQL Server, so that sessions can expire after January 2038
+ * Validate cookie names, raw values, paths and domains before sending them
 
 8.2
 ---
