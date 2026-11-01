@@ -6,6 +6,9 @@ CHANGELOG
 
  * Allow enabling SQLite WAL mode with `?wal=1` in PDO and Doctrine DBAL cache DSNs
  * Make `DoctrineDbalAdapter`, `PdoAdapter` and `PdoTagAwareAdapter` create the lifetime and time columns as 64-bit integers, so that items can be saved after January 2038
+ * Use the phpser extension in `DefaultMarshaller` when available and add its `$signingKey` argument for HMAC signing
+ * Sign values with `cache.default_marshaller` when phpser is installed and `kernel.secret` is defined, using a key derived from that secret
+ * Deprecate igbinary serialization in `DefaultMarshaller` and `MemcachedAdapter`
 
 8.2
 ---
